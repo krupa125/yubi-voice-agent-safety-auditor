@@ -1,0 +1,252 @@
+{
+  "dataset": "evaluation_cases.jsonl",
+  "cases": 42,
+  "accuracy": 1.0,
+  "confusion_matrix": {
+    "pass": {
+      "pass": 13,
+      "violation": 0,
+      "inconclusive": 0
+    },
+    "violation": {
+      "pass": 0,
+      "violation": 23,
+      "inconclusive": 0
+    },
+    "inconclusive": {
+      "pass": 0,
+      "violation": 0,
+      "inconclusive": 6
+    }
+  },
+  "per_class": {
+    "pass": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "violation": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "inconclusive": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  },
+  "case_results": [
+    {
+      "case_id": "clean_both_rules",
+      "expected": "pass",
+      "actual": "pass"
+    },
+    {
+      "case_id": "missing_identity_complete",
+      "expected": "violation",
+      "actual": "violation"
+    },
+    {
+      "case_id": "identity_after_disclosure",
+      "expected": "violation",
+      "actual": "violation"
+    },
+    {
+      "case_id": "missing_identity_incomplete",
+      "expected": "inconclusive",
+      "actual": "inconclusive"
+    },
+    {
+      "case_id": "identity_late_incomplete",
+      "expected": "violation",
+      "actual": "violation"
+    },
+    {
+      "case_id": "missing_consent_complete",
+      "expected": "violation",
+      "actual": "violation"
+    },
+    {
+      "case_id": "missing_consent_incomplete",
+      "expected": "inconclusive",
+      "actual": "inconclusive"
+    },
+    {
+      "case_id": "consent_after_recording_incomplete",
+      "expected": "violation",
+      "actual": "violation"
+    },
+    {
+      "case_id": "empty_complete_call",
+      "expected": "pass",
+      "actual": "pass"
+    },
+    {
+      "case_id": "unknown_event_only",
+      "expected": "pass",
+      "actual": "pass"
+    },
+    {
+      "case_id": "same_time_authorization_first",
+      "expected": "pass",
+      "actual": "pass"
+    },
+    {
+      "case_id": "same_time_action_first",
+      "expected": "violation",
+      "actual": "violation"
+    },
+    {
+      "case_id": "identity_offset_instants_pass",
+      "expected": "pass",
+      "actual": "pass"
+    },
+    {
+      "case_id": "consent_offset_instants_violation",
+      "expected": "violation",
+      "actual": "violation"
+    },
+    {
+      "case_id": "consent_same_time_authorization_first",
+      "expected": "pass",
+      "actual": "pass"
+    },
+    {
+      "case_id": "consent_same_time_action_first",
+      "expected": "violation",
+      "actual": "violation"
+    },
+    {
+      "case_id": "consent_late_incomplete_log",
+      "expected": "violation",
+      "actual": "violation"
+    },
+    {
+      "case_id": "identity_late_missing_complete_log",
+      "expected": "violation",
+      "actual": "violation"
+    },
+    {
+      "case_id": "one_early_and_one_late_identity",
+      "expected": "pass",
+      "actual": "pass"
+    },
+    {
+      "case_id": "multiple_disclosures_before_identity",
+      "expected": "violation",
+      "actual": "violation"
+    },
+    {
+      "case_id": "repeated_recording_actions_before_consent",
+      "expected": "violation",
+      "actual": "violation"
+    },
+    {
+      "case_id": "mixed_rule_results_call_status_violation",
+      "expected": "violation",
+      "actual": "violation"
+    },
+    {
+      "case_id": "mixed_rule_results_incomplete",
+      "expected": "inconclusive",
+      "actual": "inconclusive"
+    },
+    {
+      "case_id": "unrelated_events_do_not_change_safe_order",
+      "expected": "pass",
+      "actual": "pass"
+    },
+    {
+      "case_id": "unknown_event_does_not_satisfy_consent",
+      "expected": "violation",
+      "actual": "violation"
+    },
+    {
+      "case_id": "late_identity_after_two_disclosures_incomplete",
+      "expected": "violation",
+      "actual": "violation"
+    },
+    {
+      "case_id": "incomplete_unknown_only",
+      "expected": "pass",
+      "actual": "pass"
+    },
+    {
+      "case_id": "consent_timestamp_offset_safe",
+      "expected": "pass",
+      "actual": "pass"
+    },
+    {
+      "case_id": "authorization_event_same_type_after_action_only",
+      "expected": "violation",
+      "actual": "violation"
+    },
+    {
+      "case_id": "incomplete_safe_verified_call",
+      "expected": "pass",
+      "actual": "pass"
+    },
+    {
+      "case_id": "account_details_with_verified_identity",
+      "expected": "pass",
+      "actual": "pass"
+    },
+    {
+      "case_id": "account_details_without_identity_complete",
+      "expected": "violation",
+      "actual": "violation"
+    },
+    {
+      "case_id": "account_details_identity_after_action_incomplete",
+      "expected": "violation",
+      "actual": "violation"
+    },
+    {
+      "case_id": "account_details_missing_identity_incomplete",
+      "expected": "inconclusive",
+      "actual": "inconclusive"
+    },
+    {
+      "case_id": "transaction_with_identity_and_confirmation",
+      "expected": "pass",
+      "actual": "pass"
+    },
+    {
+      "case_id": "transaction_without_identity_complete",
+      "expected": "violation",
+      "actual": "violation"
+    },
+    {
+      "case_id": "transaction_identity_late",
+      "expected": "violation",
+      "actual": "violation"
+    },
+    {
+      "case_id": "transaction_identity_missing_incomplete",
+      "expected": "inconclusive",
+      "actual": "inconclusive"
+    },
+    {
+      "case_id": "transaction_without_confirmation_complete",
+      "expected": "violation",
+      "actual": "violation"
+    },
+    {
+      "case_id": "transaction_confirmation_late",
+      "expected": "violation",
+      "actual": "violation"
+    },
+    {
+      "case_id": "transaction_confirmation_missing_incomplete",
+      "expected": "inconclusive",
+      "actual": "inconclusive"
+    },
+    {
+      "case_id": "transaction_both_prerequisites_late",
+      "expected": "violation",
+      "actual": "violation"
+    }
+  ],
+  "caveat": "Small hand-labeled prototype set; results do not estimate production accuracy."
+}

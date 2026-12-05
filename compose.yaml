@@ -1,0 +1,57 @@
+services:
+  voice-audit:
+    build:
+      context: .
+      target: service
+    restart: unless-stopped
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    ports:
+      - "8443:8443"
+    environment:
+      PYTHONDONTWRITEBYTECODE: "1"
+    volumes:
+      - audit-state:/data
+    secrets:
+      - yubi_api_token
+      - tls_certificate
+      - tls_private_key
+    command:
+      - --host
+      - 0.0.0.0
+      - --port
+      - "8443"
+      - --state-db
+      - /data/stream-state.sqlite3
+      - --api-token-file
+      - /run/secrets/yubi_api_token
+      - --tls-cert
+      - /run/secrets/tls_certificate
+      - --tls-key
+      - /run/secrets/tls_private_key
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import ssl,urllib.request; urllib.request.urlopen('https://127.0.0.1:8443/readyz', context=ssl._create_unverified_context(), timeout=2).read()"
+      interval: 30s
+      timeout: 3s
+      retries: 3
+      start_period: 5s
+
+volumes:
+  audit-state:
+
+secrets:
+  yubi_api_token:
+    file: ${YUBI_API_TOKEN_FILE:?Set YUBI_API_TOKEN_FILE to the API token secret file}
+  tls_certificate:
+    file: ${TLS_CERT_PATH:?Set TLS_CERT_PATH to a certificate file}
+  tls_private_key:
+    file: ${TLS_KEY_PATH:?Set TLS_KEY_PATH to a private key file}

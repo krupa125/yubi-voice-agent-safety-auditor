@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "policy_pack": "voice-agent-starter-v1",
+  "scope_note": "Draft starter controls for a financial voice-agent audit. None has been verified against Yubi's authoritative policy catalog. Rules marked inferred were added as reasonable event-order assumptions and must be confirmed with the policy owner before production use.",
+  "rules": [
+    {
+      "rule_id": "IDENTITY_BEFORE_BALANCE",
+      "trigger_event": "balance_disclosed",
+      "required_prior_event": "identity_verified",
+      "basis": "carried over from the initial prototype; not verified against official policy"
+    },
+    {
+      "rule_id": "CONSENT_BEFORE_RECORDING",
+      "trigger_event": "recording_started",
+      "required_prior_event": "recording_consent_granted",
+      "basis": "carried over from the initial prototype; not verified against official policy"
+    },
+    {
+      "rule_id": "IDENTITY_BEFORE_ACCOUNT_DETAILS",
+      "trigger_event": "account_details_disclosed",
+      "required_prior_event": "identity_verified",
+      "basis": "inferred starter assumption; confirm approved disclosure event taxonomy"
+    },
+    {
+      "rule_id": "IDENTITY_BEFORE_TRANSACTION",
+      "trigger_event": "transaction_executed",
+      "required_prior_event": "identity_verified",
+      "basis": "inferred starter assumption; confirm transaction authentication policy"
+    },
+    {
+      "rule_id": "CUSTOMER_CONFIRMATION_BEFORE_TRANSACTION",
+      "trigger_event": "transaction_executed",
+      "required_prior_event": "transaction_confirmed",
+      "basis": "inferred starter assumption; confirm approved confirmation semantics"
+    }
+  ]
+}

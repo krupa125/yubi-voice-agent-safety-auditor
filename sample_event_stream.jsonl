@@ -1,0 +1,8 @@
+{"record_id":"feed-0001","call_id":"stream-clean-001","event":{"type":"identity_verified","timestamp":"2026-12-04T09:00:00Z","evidence":"verification passed"}}
+{"record_id":"feed-0002","call_id":"stream-incomplete-002","event":{"type":"balance_disclosed","timestamp":"2026-12-04T09:00:02Z","evidence":"balance disclosed"}}
+{"record_id":"feed-0003","call_id":"stream-clean-001","event":{"type":"balance_disclosed","timestamp":"2026-12-04T09:00:03Z","evidence":"balance disclosure"}}
+{"record_id":"feed-0004","call_id":"stream-late-003","event":{"type":"recording_started","timestamp":"2026-12-04T09:00:04Z","evidence":"recording started"}}
+{"record_id":"feed-0005","call_id":"stream-clean-001","call_closed":true,"events_complete":true}
+{"record_id":"feed-0006","call_id":"stream-late-003","event":{"type":"recording_consent_granted","timestamp":"2026-12-04T09:00:05Z","evidence":"late consent"}}
+{"record_id":"feed-0007","call_id":"stream-incomplete-002","call_closed":true,"events_complete":false}
+{"record_id":"feed-0008","call_id":"stream-late-003","call_closed":true,"events_complete":true}

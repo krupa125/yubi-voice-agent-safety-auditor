@@ -1,0 +1,24 @@
+﻿{
+    "calls":  100000,
+    "reports":  100000,
+    "statuses":  {
+                     "violation":  50000,
+                     "pass":  25000,
+                     "inconclusive":  25000
+                 },
+    "input_bytes":  46475000,
+    "docker_build_seconds":  2.159,
+    "container_run_seconds":  18.553,
+    "end_to_end_container_calls_per_second":  5389.83,
+    "docker_cli":  "C:\\Users\\krupa\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe",
+    "docker_image":  "yubi-voice-auditor",
+    "docker_version":  "Docker version 29.10.1, build c48360f",
+    "python_version":  "Python 3.13.2",
+    "os":  "Microsoft Windows 10.0.26200",
+    "machine":  "KRUPA-DEVARAJ",
+    "processor":  "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "powershell":  "5.1.26100.9818",
+    "scope":  "Includes container startup, JSONL parsing, auditing, and writing report to a bind-mounted project folder; excludes image build and PowerShell validation of report rows.",
+    "input_file":  "container-benchmark-input-20261204-215358-fc72ffc5.jsonl",
+    "report_file":  "container-benchmark-report-20261204-215358-fc72ffc5.jsonl"
+}

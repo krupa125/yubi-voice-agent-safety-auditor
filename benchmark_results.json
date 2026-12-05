@@ -1,0 +1,82 @@
+{
+  "benchmark": "in-memory audit_call synthetic workload",
+  "calls_per_run": 100000,
+  "runs": 5,
+  "events_per_call": "2 or 4; mix of pass, violation, inconclusive",
+  "elapsed_seconds_median": 2.3090382,
+  "throughput_calls_per_second_median": 43308.07519771653,
+  "throughput_calls_per_second_stdev": 11339.722119155645,
+  "throughput_calls_per_second_samples": [
+    68128.69947354229,
+    52490.972208917214,
+    40923.23304835894,
+    42682.21528550859,
+    43308.07519771653
+  ],
+  "latency_microseconds_median_of_run_percentiles": {
+    "p50": 21.9,
+    "p95": 26.0,
+    "p99": 41.9,
+    "max": 2696.0
+  },
+  "environment": {
+    "timestamp_utc": "2026-12-05T06:52:01.645636+00:00",
+    "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "logical_cpu_count": 12
+  },
+  "scope_note": "Five-run default; reports median and sample standard deviation. Measures in-memory single-process audit_call only; excludes JSONL parsing, disk I/O, concurrency, network, and production ingestion.",
+  "per_run": [
+    {
+      "elapsed_seconds": 1.4678102,
+      "throughput_calls_per_second": 68128.69947354229,
+      "latency_microseconds": {
+        "p50": 12.0,
+        "p95": 21.7,
+        "p99": 41.9,
+        "max": 6270.2
+      }
+    },
+    {
+      "elapsed_seconds": 1.9050895,
+      "throughput_calls_per_second": 52490.972208917214,
+      "latency_microseconds": {
+        "p50": 19.1,
+        "p95": 25.2,
+        "p99": 44.0,
+        "max": 1256.2
+      }
+    },
+    {
+      "elapsed_seconds": 2.4435997,
+      "throughput_calls_per_second": 40923.23304835894,
+      "latency_microseconds": {
+        "p50": 22.0,
+        "p95": 26.2,
+        "p99": 42.5,
+        "max": 4231.6
+      }
+    },
+    {
+      "elapsed_seconds": 2.3428962,
+      "throughput_calls_per_second": 42682.21528550859,
+      "latency_microseconds": {
+        "p50": 22.0,
+        "p95": 26.0,
+        "p99": 38.2,
+        "max": 1629.7
+      }
+    },
+    {
+      "elapsed_seconds": 2.3090382,
+      "throughput_calls_per_second": 43308.07519771653,
+      "latency_microseconds": {
+        "p50": 21.9,
+        "p95": 26.0,
+        "p99": 39.1,
+        "max": 2696.0
+      }
+    }
+  ]
+}
