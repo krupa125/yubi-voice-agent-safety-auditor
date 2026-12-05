@@ -1,9 +1,9 @@
 # Problem 4 - AI Voice Agent Safety & Invariant Verification
 
-Candidate Name: [Fill in full name]
-Institution & Roll Identifier: [Fill in college and roll number]
-GitHub Repository Link: [Add repository URL]
-Target Commit Hash: [Add frozen submission commit SHA]
+Candidate Name: Ramisetty Krupa Devaraj
+Institution & Roll Identifier: Vellore Institute of Technology - Andhra Pradesh & 23BCE9136
+GitHub Repository Link: https://github.com/krupa125/yubi-voice-agent-safety-auditor
+Target Commit Hash: 243efaf114f44d74b4decaba542689a4986503eb
 
 ## 1. Problem Definition
 
@@ -37,6 +37,3 @@ The design favors deterministic, inspectable rules and a dependency-free runtime
 
 Codex assisted with implementation and review. An early version treated a missing prior event in an incomplete log as inconclusive even when that event appeared later. Review identified that later evidence proves the ordering violation. The rule was corrected and a regression test was added for late verification in an incomplete log.
 
----
-
-Complete the bracketed candidate, institution, repository, and commit fields before submission. Create and freeze the repository commit before replacing the commit placeholder.
